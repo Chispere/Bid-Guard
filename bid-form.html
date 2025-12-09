@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Submit Bid — BidGuard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card mx-auto" style="max-width:720px">
+      <h3>Submit Bid</h3>
+      <form id="bidForm">
+        <label>Project</label>
+        <input id="projectName" class="form-control mb-2" readonly>
+        <label>Amount (₦)</label>
+        <input id="bidAmount" type="number" class="form-control mb-2">
+        <label>Upload Proposal (PDF preferred)</label>
+        <input id="proposalFiles" type="file" class="form-control mb-2" multiple>
+        <div id="proposalFilesList" class="small text-muted"></div>
+        <button type="submit" class="btn btn-primary">Submit Bid</button>
+      </form>
+      <p id="bidMsg" class="mt-2"></p>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

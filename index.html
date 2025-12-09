@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BidGuard — Transparent e-Bidding</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+        <a class="navbar-brand brand" href="index.html">Bid<span style="color:#0b74a6">Guard</span></a>
+        <div>
+        <a class="btn btn-outline me-2" href="vendor-login.html">Vendor</a>
+        <a class="btn btn-primary" href="admin-login.html">Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="container col-xxl-8 px-4 py-5 custom-card"> 
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> 
+          <div class="col-10 col-sm-8 col-lg-6"> 
+            <img src="\assets\transparency.png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> 
+          </div> 
+          <div class="col-lg-6">
+             <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Say Goodbye to Procurement Fraud</h1> 
+             <p class="lead text-muted">Bid fairly, openly, and track every tender transparently.</p> 
+             <div class="d-grid gap-2 d-md-flex justify-content-md-start"> 
+                <a href="vendor-login.html" type="button" class="btn btn-primary btn-lg px-4 me-md-2 custom-card">Get Started</a>  
+              </div> 
+          </div> 
+        </div> 
+      </div>
+  
+
+    
+  <section class="py-5" id="about">
+    <div class="container">
+      <h2 class="fw-bold mb-3">About BidGuard</h2>
+      <p class="lead text-muted">
+        BidGuard is an e-bidding platform that ensures transparent procurement in the oil and gas sector.
+        Vendors can submit bids openly, while admins can verify bids using AI-assisted scoring to award the best contracts.
+      </p>
+    </div>
+  </section>
+
+  <div class="container px-4 py-5 custom-card" id="hanging-icons">
+    <h2 class="pb-2 border-bottom">Our Key Features</h2> 
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3"> 
+      <div class="col d-flex align-items-start"> 
+        <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"> 
+          <img width="50" height="50" src="https://img.icons8.com/ios/50/assignment-turned-in.png" alt="assignment-turned-in"/>
+        </div> 
+        <div> 
+          <h3 class="fs-2 text-body-emphasis">Audit Tracking</h3> 
+          <p>Track all procurement and bidding activities in real-time to prevent errors or fraud.</p>
+          </div> 
+      </div> 
+      <div class="col d-flex align-items-start"> 
+        <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"> 
+          <img width="50" height="50" src="https://img.icons8.com/ios/50/management.png" alt="management"/>
+        </div> 
+        <div> 
+          <h3 class="fs-2 text-body-emphasis">Bid Management</h3> 
+          <p>Vendors can submit bids easily, and admins can review, approve, or reject efficiently.</p> 
+        </div> 
+      </div> <div class="col d-flex align-items-start"> 
+        <div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"> 
+          <img width="48" height="48" src="https://img.icons8.com/material-outlined/48/bard--v2.png" alt="bard--v2"/>
+        </div> 
+        <div> 
+          <h3 class="fs-2 text-body-emphasis">AI Verification</h3> 
+          <p>Automatically evaluates bids based on set criteria, helping identify the most competitive offers.</p> 
+        </div> 
+      </div> 
+    </div>
+
+    <section class="card py-5  custom-card" style="background-color: white; border: none;">
+        <div class="pb-2 border-bottom">
+            <h3 id="how">How it works</h3>
+        </div>
+        <div class="container col-xxl-8 px-4 py-5 custom-card">
+         <div class="row">
+        <div class="col-md-3 text-center fw-bold mb-4 text-center">
+          <h5>1. Register</h5>
+          <p class="text-muted">Vendors sign up and upload verification documents.</p>
+        </div>
+        <div class="col-md-3 text-center">
+          <h5>2. Browse Tenders</h5>
+          <p class="text-muted">Vendors view active projects and deadlines.</p>
+        </div>
+        <div class="col-md-3 text-center">
+          <h5>3. Submit Bids</h5>
+          <p class="text-muted">Upload proposals and supporting files.</p>
+        </div>
+        <div class="col-md-3 text-center">
+          <h5>4. Admin Review</h5>
+          <p class="text-muted">Admin reviews, AI scores, and awards contract.</p>
+        </div>
+      </div>
+        </div>
+    </section>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <footer class="footer">© 2025 BidGuard</footer>
+</body>
+</html>

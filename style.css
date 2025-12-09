@@ -1,0 +1,71 @@
+/* styles.css - shared across pages */
+:root{
+    --primary:#0ea5e9;
+    --dark:#111827;
+    --muted:#6b7280;
+    --card:#ffffff;
+    --bg:#f3f4f6;
+  }
+  
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+    background:var(--bg);
+    color:var(--dark);
+    -webkit-font-smoothing:antialiased;
+  }
+  #how{
+    margin: 20px 20px 20px;
+  }
+  .container{max-width:1100px;margin:32px auto;padding:0 16px}
+
+  .fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  
+  /* Navbar */
+  .navbar{background:#fff;border-bottom:1px solid #e6e9ee}
+  .navbar .brand{font-weight:700;color:var(--primary)}
+  
+  /* Cards */
+  .card{background:var(--card);border-radius:10px;padding:16px;box-shadow:0 6px 18px rgba(13,18,25,0.04);margin-bottom:16px}
+  
+  /* Buttons */
+  .btn-primary{background:var(--primary);border:none;color:#fff}
+  .btn-outline{background:transparent;border:1px solid #e6e9ee;color:var(--dark)}
+  
+  /* Tables */
+  .table{width:100%;border-collapse:separate;border-spacing:0 10px}
+  .table thead th{font-weight:600;color:var(--muted);text-align:left;padding:8px 12px}
+  .table tbody tr{background:#fff;border-radius:8px;box-shadow:0 6px 12px rgba(10,10,10,0.02)}
+  .table td{padding:12px}
+  
+  /* Forms */
+  input.form-control, select.form-control, textarea.form-control{
+    width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee;
+  }
+  input.form-control:focus{outline:none;box-shadow:0 0 0 4px rgba(14,165,233,0.08);border-color:var(--primary)}
+  
+  /* Small helper */
+  .badge-pending{background:#fbbf24;color:#111;padding:6px 10px;border-radius:999px}
+  .badge-accepted{background:#10b981;color:#fff;padding:6px 10px;border-radius:999px}
+  .badge-rejected{background:#ef4444;color:#fff;padding:6px 10px;border-radius:999px}
+  
+  /* File list style under file input */
+  #proposalFilesList{font-size:0.9rem;color:var(--muted);margin-top:8px}
+  
+  /* Modal (simple) - Bootstrap will handle real modal if present */
+  .modal-body .card{margin-bottom:10px}
+  .footer{padding:20px;text-align:center;color:var(--muted)}
+  
